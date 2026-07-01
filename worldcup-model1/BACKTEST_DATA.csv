@@ -1,0 +1,8 @@
+match_id,match,pre_90_prediction,pre_score_prediction,pre_advance_prediction,actual_90_result,actual_score,actual_advance,hit_90,hit_score,hit_advance,main_error,model_lesson
+001,South Africa vs Canada,Canada win,0-1,Canada,Canada win,0-1,Canada,yes,yes,yes,none,small-win model worked
+002,Brazil vs Japan,Brazil win,2-1,Brazil,Brazil win,2-1,Brazil,yes,yes,yes,none,high-resistance team can score but favorite depth matters
+003,Germany vs Paraguay,Germany win,2-0,Germany,draw,1-1,Paraguay,no,no,no,overtrusted handicap,strong handicap cannot override high-resistance low block
+004,Netherlands vs Morocco,draw,1-1,Netherlands,draw,1-1,Morocco,yes,yes,no,underweighted penalties,goalkeeper and penalty tail must increase
+005,Ivory Coast vs Norway,Norway win,1-2,Norway,Norway win,1-2,Norway,yes,yes,yes,none,late elite finisher effect worked
+006,France vs Sweden,France win,2-0,France,France win,3-0,France,yes,no,yes,underestimated favorite margin,France-type multi-threat team can cover handicap
+007,Mexico vs Ecuador,draw,1-1,Mexico,Mexico win,2-0,Mexico,no,no,yes,overweighted draw,stable home clean-sheet team should not be over-downgraded

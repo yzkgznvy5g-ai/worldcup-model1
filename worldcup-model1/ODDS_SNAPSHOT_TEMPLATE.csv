@@ -1,0 +1,4 @@
+match_id,timestamp,home,away,odds_home,odds_draw,odds_away,handicap,odds_hcap_win,odds_hcap_draw,odds_hcap_loss,change_note,model_reaction
+080,2026-07-01 12:00,England,DR Congo,1.17,5.13,12.50,-1,1.64,3.80,3.90,"England slight drift, draw shortened","lower England -1 confidence slightly"
+081,2026-07-01 12:00,Belgium,Senegal,1.97,2.98,3.49,-1,4.31,3.43,1.65,"Belgium drift, Senegal and draw shortened","move 1-1 to first"
+082,2026-07-01 12:00,USA,Bosnia,1.22,4.91,9.40,-1,1.77,3.75,3.36,"USA -1 shortened","raise 2-0 and USA -1 slightly"
